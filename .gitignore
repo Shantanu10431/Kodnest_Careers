@@ -1,0 +1,13 @@
+node_modules
+.next
+dist
+.turbo
+*.log
+.env
+.env.local
+.DS_Store
+coverage
+output/pdf/*.pdf
+tmp/pdfs/*
+!output/pdf/.gitkeep
+!tmp/pdfs/.gitkeep

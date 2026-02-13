@@ -1,0 +1,10 @@
+{
+  "name": "@kodnest/events",
+  "version": "0.0.1",
+  "private": true,
+  "main": "./src/outbox.ts",
+  "types": "./src/outbox.ts",
+  "scripts": {},
+  "dependencies": {},
+  "devDependencies": {}
+}

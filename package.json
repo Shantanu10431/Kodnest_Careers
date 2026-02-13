@@ -1,0 +1,21 @@
+{
+  "name": "kodnest-careers",
+  "version": "0.0.1",
+  "private": true,
+  "packageManager": "pnpm@9.14.2",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "test": "turbo run test:unit test:integration",
+    "db:generate": "pnpm --filter @kodnest/db generate",
+    "db:migrate": "pnpm --filter @kodnest/db migrate",
+    "db:studio": "pnpm --filter @kodnest/db studio",
+    "docker:up": "./infra/scripts/up-local.sh",
+    "docker:down": "./infra/scripts/down-local.sh",
+    "docker:reset": "./infra/scripts/reset-local.sh"
+  },
+  "devDependencies": {
+    "turbo": "^2.3.0"
+  }
+}

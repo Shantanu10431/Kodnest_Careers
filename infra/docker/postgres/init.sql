@@ -1,0 +1,2 @@
+-- KodNestCareers Postgres init
+-- Placeholder for custom init scripts

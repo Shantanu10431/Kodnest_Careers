@@ -1,0 +1,10 @@
+{
+  "name": "@kodnest/config",
+  "version": "0.0.1",
+  "private": true,
+  "main": "./src/env.ts",
+  "types": "./src/env.ts",
+  "scripts": {},
+  "dependencies": {},
+  "devDependencies": {}
+}
